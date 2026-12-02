@@ -36,9 +36,13 @@ Los píxeles de Meta y Google ya vienen soportados en el bloque `window.CAMPANA`
 
 ## Probar en local
 
+Con el Caddy local levantado (`ruta.test` → puerto 4321):
+
 ```bash
-docker build -t ruta-v2 . && docker run --rm -p 8080:80 ruta-v2
-# http://localhost:8080
+docker compose -f docker-compose.dev.yml up -d --build
+# http://ruta.test
 ```
 
-Sin Docker (sin el píxel inyectado): `python3 -m http.server 8080 -d site`
+Para apagarlo: `docker compose -f docker-compose.dev.yml down`
+
+Sin Docker (sin el píxel inyectado): `python3 -m http.server 4321 -d site`
