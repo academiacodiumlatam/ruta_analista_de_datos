@@ -1,0 +1,6 @@
+# Prueba local: http://ruta.test (Caddy local → host.docker.internal:4321)
+services:
+  app:
+    build: .
+    ports:
+      - "4321:80"

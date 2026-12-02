@@ -5,6 +5,26 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es/1.0.
 
 ---
 
+## [2.0.0] - 2026-12-02
+
+### Cambiado
+- **Rediseño total de la landing**: se reemplaza el sitio en Astro + React por la nueva landing en HTML estático enviada por la empresa (enlace del perfil de TikTok)
+  - Contenido en `site/` como copia exacta del zip recibido; se actualiza reemplazando la carpeta completa
+  - Nueva oferta: S/ 280 (S/ 350 con certificación del Colegio de Estadísticos), inicio el 15 de diciembre de 2026
+  - Incluye temario interactivo, portafolio en video, cuenta regresiva y chat "Pregúntale a Viernes"
+  - WhatsApp de TikTok (+51 912 454 308) con referencia `(ref: RUTA-tiktok)` en los mensajes
+- `Dockerfile` simplificado: solo nginx, sin paso de compilación
+
+### Agregado
+- `tracking/tiktok.js`: píxel de TikTok (desactivado hasta configurar el ID) con eventos `Contact` (clic en WhatsApp) y `ViewContent` (descarga del temario); se inyecta en `index.html` al construir la imagen
+- `README.md` con la estructura y el procedimiento para actualizar desde un zip nuevo
+- `docs/LEEME-PROGRAMADOR.txt` con las instrucciones originales
+
+### Eliminado
+- Proyecto Astro (`src/`, `public/`, `astro.config.mjs`, `package.json`, lockfiles, `tsconfig.json`). La v1 queda disponible en el tag `v1.13`
+
+---
+
 ## [1.13] - 2026-09-11
 
 ### Agregado

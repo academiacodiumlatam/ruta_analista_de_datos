@@ -1,0 +1,17 @@
+LANDING "RUTA DEL ANALISTA DE DATOS" (enlace del perfil de TikTok) - Academia Codium Latam
+=========================================================================================
+
+Página estática: subir TODO el contenido de esta carpeta a la RAÍZ del subdominio
+  https://rutadelanalista.academiacodium.com/
+(index.html, logo.png, video-ruta.mp4, video-ruta.jpg, temario-ruta-analista.pdf, carpetas areas/ y portafolio/).
+Activar HTTPS. No necesita base de datos ni compilación.
+
+DNS: crear el subdominio "rutadelanalista" apuntando al hosting donde se suba (registro A o CNAME).
+
+ESTA VERSIÓN NO LLEVA PÍXEL (metaPixel vacío a propósito). Es el enlace de referencia del perfil de TikTok.
+Los leads que escriban por WhatsApp desde aquí llegan marcados "(ref: RUTA-tiktok)". No quitar ese texto.
+
+CHAT "PREGÚNTALE A VIERNES": ya acepta peticiones desde https://rutadelanalista.academiacodium.com.
+
+ACTUALIZACIONES: cuando cambien las fechas de la siguiente ruta, Kevin enviará un zip nuevo; reemplazar todos los archivos.
+WhatsApp de esta versión: +51 912 454 308 (el de TikTok).
