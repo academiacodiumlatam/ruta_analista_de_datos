@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruta del Analista de Datos · Academia Codium Latam</title>
+<meta name="description" content="Conviértete en Analista de Datos en 3 meses: Excel, Power BI, Python, SQL e IA. 90 horas en vivo, 13 certificaciones y un portafolio de proyectos reales. Inicia el 15 de diciembre.">
+<meta property="og:title" content="Ruta del Analista de Datos + IA con Claude · Inicia el 15 de diciembre">
+<meta property="og:description" content="90 horas en vivo, 13 certificaciones y portafolio de proyectos reales. S/ 280 · con certificación del Colegio de Estadísticos del Perú S/ 350 (hasta el 15/12).">
+<meta property="og:image" content="video-ruta.jpg">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+  // ===== CONFIGURACIÓN DE LA CAMPAÑA (cambiar aquí) =====
+  window.CAMPANA = {
+    precio: "S/ 280",                       // inversión total que se muestra
+    precioNota: "Todo el programa · S/ 350 con la certificación del Colegio de Estadísticos",
+    fin: "2026-12-15T20:00:00-05:00",       // inicio de clases (hora de Perú): fin de la cuenta regresiva
+    origen: "tiktok",                        // origen por defecto de los leads si el enlace no trae ?src= (p. ej. "tiktok")
+    whatsapp: "51912454308",               // WhatsApp de TikTok (+51 912 454 308)
+    metaPixel: "",                          // ID del píxel de Meta (vacío = no se carga)
+    ga4: "",                                // ID de Google Analytics 4, p. ej. G-XXXXXXX
+    googleAds: "",                          // ID de Google Ads, p. ej. AW-XXXXXXX
+    googleAdsConversion: ""                 // etiqueta de conversión de Google Ads, p. ej. AW-XXXXXXX/abcDEF
+  };
+</script>
+<style>
+  :root {
+    --naranja: #ff6f00; --naranja2: #ff9a3c; --naranja-suave: #fff3e8;
+    --turquesa: #03978f; --turquesa-claro: #3ce0d6; --turquesa-osc: #0b5753; --turquesa-suave: #e6f7f5;
+    --tinta: #1d2128; --grafito: #282c33; --texto: #3f4651; --suave: #6b7380; --borde: #ebe7e2; --fondo: #fbf9f7;
+    --radio: 22px; --sombra: 0 18px 50px -24px rgba(40, 44, 51, .35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Plus Jakarta Sans", system-ui, sans-serif; color: var(--texto); background: #fff; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  .contenedor { width: min(1180px, 100% - 40px); margin-inline: auto; }
+  h1, h2, h3 { color: var(--tinta); line-height: 1.12; letter-spacing: -.02em; }
+  h2 { font-size: clamp(28px, 4vw, 44px); font-weight: 800; }
+  section { padding: 84px 0; }
+  .etiqueta { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--naranja); }
+  .etiqueta::before { content: ""; width: 22px; height: 3px; border-radius: 3px; background: currentColor; }
+  .sub { color: var(--suave); font-size: 18px; max-width: 680px; margin-top: 12px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-weight: 800; border-radius: 14px; padding: 16px 26px; font-size: 16.5px; transition: transform .2s, box-shadow .2s, background .2s; cursor: pointer; border: 0; font-family: inherit; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-naranja { background: var(--naranja); color: #fff; box-shadow: 0 14px 30px -14px rgba(255, 111, 0, .8); }
+  .btn-naranja:hover { background: #f06400; }
+  .btn-wa { background: #25d366; color: #fff; box-shadow: 0 14px 30px -14px rgba(37, 211, 102, .8); }
+  .btn-borde { background: #fff; color: var(--tinta); border: 1.5px solid var(--borde); }
+  .pulso { animation: pulso 2.2s ease-in-out infinite; }
+  @keyframes pulso { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 111, 0, .45); } 50% { box-shadow: 0 0 0 12px rgba(255, 111, 0, 0); } }
+
+  /* Barra de urgencia */
+  .urgencia { background: var(--grafito); color: #fff; font-size: 14.5px; text-align: center; padding: 10px 16px; }
+  .urgencia b { color: var(--naranja2); }
+
+  header { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, .94); backdrop-filter: blur(14px); border-bottom: 1px solid var(--borde); }
+  header .contenedor { display: flex; align-items: center; gap: 20px; height: 70px; }
+  .marca { display: flex; align-items: center; gap: 12px; }
+  .marca img { width: 36px; }
+  .marca b { display: block; font-size: 18px; font-weight: 800; color: var(--tinta); line-height: 1; }
+  .marca small { font-size: 11px; font-weight: 700; letter-spacing: .22em; color: var(--turquesa); }
+  header .btn { margin-left: auto; padding: 11px 18px; font-size: 14.5px; }
+
+  /* Portada */
+  .hero { background: radial-gradient(1000px 500px at 85% -10%, var(--turquesa-suave), transparent), var(--fondo); padding: 64px 0 72px; }
+  .hero .contenedor { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; }
+  .hero h1 { font-size: clamp(36px, 5.2vw, 62px); font-weight: 800; margin-top: 14px; }
+  .hero h1 em { font-style: normal; color: var(--naranja); }
+  .hero h1 .ia { color: var(--turquesa); white-space: nowrap; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .chip { background: #fff; border: 1px solid var(--borde); border-radius: 999px; padding: 8px 14px; font-weight: 700; font-size: 14px; color: var(--tinta); }
+  .precio-caja { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 26px; }
+  .precio { font-size: 46px; font-weight: 800; color: var(--tinta); letter-spacing: -.03em; line-height: 1; }
+  .precio small { display: block; font-size: 14px; font-weight: 600; color: var(--suave); letter-spacing: 0; margin-top: 6px; }
+  .ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+  .video { position: relative; border-radius: 24px; overflow: hidden; box-shadow: var(--sombra); aspect-ratio: 9 / 16; max-height: 640px; width: 100%; max-width: 360px; justify-self: center; background: #000; }
+  .video video { width: 100%; height: 100%; object-fit: cover; }
+  .video button { position: absolute; left: 50%; transform: translateX(-50%); bottom: 18px; white-space: nowrap; font-size: 16px; background: var(--naranja); color: #fff; border: 0; border-radius: 999px; padding: 9px 14px; font-weight: 700; font-family: inherit; cursor: pointer; }
+
+  /* Cuenta regresiva */
+  .cuenta { display: flex; gap: 10px; margin-top: 18px; }
+  .cuenta div { background: var(--grafito); color: #fff; border-radius: 14px; padding: 10px 12px; min-width: 70px; text-align: center; }
+  .cuenta b { display: block; font-size: 26px; font-weight: 800; line-height: 1; }
+  .cuenta span { font-size: 11.5px; text-transform: uppercase; letter-spacing: .08em; color: #c9ced6; }
+  .cuenta-txt { margin-top: 18px; font-weight: 700; color: var(--tinta); }
+
+  /* Cifras */
+  .cifras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 40px; }
+  .cifra { background: #fff; border: 1px solid var(--borde); border-radius: var(--radio); padding: 24px; text-align: center; }
+  .cifra b { display: block; font-size: 40px; font-weight: 800; color: var(--turquesa); line-height: 1; }
+  .cifra span { display: block; margin-top: 8px; font-weight: 600; color: var(--tinta); }
+
+  /* Tarjetas */
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 36px; }
+  .tarjeta { background: #fff; border: 1px solid var(--borde); border-radius: var(--radio); padding: 26px; box-shadow: var(--sombra); }
+  .tarjeta .ico { font-size: 30px; }
+  .tarjeta h3 { font-size: 20px; margin-top: 12px; }
+  .tarjeta p { margin-top: 8px; color: var(--suave); }
+  .tarjeta.destacada { border: 2px solid var(--naranja); background: var(--naranja-suave); }
+  .sello { display: inline-block; background: var(--naranja); color: #fff; font-size: 12px; font-weight: 800; border-radius: 999px; padding: 4px 10px; letter-spacing: .04em; }
+
+  /* Plan de estudios */
+  .plan { background: var(--fondo); }
+  .linea { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 36px; }
+  .curso { background: #fff; border: 1px solid var(--borde); border-radius: 18px; padding: 16px 18px; display: flex; gap: 12px; align-items: center; }
+  .curso img { width: 40px; height: 40px; object-fit: contain; flex: none; }
+  .curso b { display: block; color: var(--tinta); font-size: 15.5px; }
+  .curso span { font-size: 13.5px; color: var(--suave); }
+
+  /* Proyectos */
+  .proyectos { background: var(--grafito); color: #d6dae0; }
+  .proyectos h2 { color: #fff; }
+  .proyectos .sub { color: #c3c8cf; }
+  .mosaico { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 36px; }
+  .proyecto { display: block; border-radius: 16px; overflow: hidden; background: #fff; color: var(--tinta); text-decoration: none; box-shadow: var(--sombra); }
+  .proyecto video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #3a3f47; }
+  .proyecto span { display: block; padding: 12px 16px; }
+  .proyecto b { display: block; font-size: 15.5px; line-height: 1.3; }
+  .proyecto small { color: var(--turquesa); font-weight: 700; font-size: 13px; }
+
+  /* Valor */
+  .valor { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+  .valor ul { list-style: none; display: grid; gap: 10px; margin-top: 18px; }
+  .valor li { display: flex; gap: 10px; font-weight: 600; color: var(--tinta); }
+  .valor li::before { content: "✓"; color: var(--turquesa); font-weight: 800; }
+  .caja-precio { background: var(--grafito); color: #fff; border-radius: 28px; padding: 34px; text-align: center; box-shadow: var(--sombra); }
+  .caja-precio .precio { color: #fff; font-size: 60px; }
+  .caja-precio .precio small { color: #c9ced6; font-size: 15px; }
+  .caja-precio .detalle { margin-top: 16px; color: #d6dae0; }
+  .caja-precio .btn { width: 100%; margin-top: 22px; }
+
+  /* Preguntas */
+  details { background: #fff; border: 1px solid var(--borde); border-radius: 16px; padding: 18px 20px; margin-top: 12px; }
+  summary { font-weight: 800; color: var(--tinta); cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 10px; }
+  summary::after { content: "+"; color: var(--naranja); font-size: 22px; line-height: 1; }
+  details[open] summary::after { content: "−"; }
+  details p { margin-top: 10px; color: var(--suave); }
+
+  .cierre { background: linear-gradient(135deg, var(--turquesa-osc), var(--turquesa)); color: #e6f7f5; text-align: center; }
+  .cierre h2 { color: #fff; }
+  .cierre .cuenta { justify-content: center; }
+  .cierre .cuenta div { background: rgba(0, 0, 0, .25); }
+
+  footer { background: var(--tinta); color: #9aa2ad; font-size: 14px; padding: 28px 0; text-align: center; }
+
+  .revelar { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .revelar.visto { opacity: 1; transform: none; }
+
+  .barra-movil { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: #fff; border-top: 1px solid var(--borde); padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); }
+  .barra-movil .btn { width: 100%; padding: 14px; }
+
+
+  /* Temario detallado */
+  .temario { background: #fff; }
+  .tm-areas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  .tm-areas button, .tm-niveles button { font-family: inherit; cursor: pointer; border: 1.5px solid var(--borde); background: #fff; color: var(--tinta); font-weight: 800; border-radius: 999px; transition: background .2s, border-color .2s, color .2s; }
+  .tm-areas button { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px 10px 12px; font-size: 15.5px; }
+  .tm-areas img { width: 26px; height: 26px; object-fit: contain; }
+  .tm-areas button[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+  .tm-niveles { display: flex; gap: 8px; margin-top: 16px; }
+  .tm-niveles button { padding: 8px 16px; font-size: 14.5px; }
+  .tm-niveles button[aria-pressed="true"] { background: var(--naranja-suave); border-color: var(--naranja); color: #b84f00; }
+  .tm-lista { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 22px; align-items: start; }
+  .tm-mod { border: 1.5px solid var(--borde); border-radius: 16px; background: var(--fondo); }
+  .tm-mod[open] { background: #fff; border-color: var(--turquesa); box-shadow: var(--sombra); }
+  .tm-mod summary { list-style: none; display: flex; align-items: center; gap: 14px; padding: 14px 16px; cursor: pointer; font-weight: 800; color: var(--tinta); font-size: 16px; line-height: 1.3; }
+  .tm-mod summary::-webkit-details-marker { display: none; }
+  .tm-mod summary::after { content: "+"; margin-left: auto; font-size: 22px; color: var(--turquesa); transition: transform .2s; }
+  .tm-mod[open] summary::after { transform: rotate(45deg); }
+  .tm-num { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: var(--turquesa-suave); color: var(--turquesa-osc); font-size: 13px; font-weight: 800; line-height: 1; text-align: center; }
+  .tm-num small { display: block; font-size: 8.5px; letter-spacing: .08em; }
+  .tm-mod ul { list-style: none; padding: 0 18px 16px 72px; margin: 0; display: grid; gap: 7px; }
+  .tm-mod li { position: relative; color: var(--texto); font-size: 15px; }
+  .tm-mod li::before { content: "✓"; position: absolute; left: -22px; color: var(--turquesa); font-weight: 800; }
+  .tm-mod li.practica { color: #b84f00; font-weight: 700; }
+  .tm-mod li.practica::before { content: "★"; color: var(--naranja); }
+  .tm-pie { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 28px; }
+  .ico-wa { width: 20px; height: 20px; flex: none; }
+  @media (max-width: 900px) {
+    .hero .contenedor, .valor { grid-template-columns: 1fr; }
+    .hero .video { order: -1; max-height: 70vh; max-width: min(100%, calc(70vh * 9 / 16)); }  /* en el celular el video va primero */
+    .hero { padding-top: 24px; }
+    .hero .video button { top: 14px; bottom: auto; }  /* que la burbuja de Viernes no lo tape */
+    /* Celular: etiqueta + título arriba y centrados, luego el video, luego el resto */
+    .hero .contenedor { gap: 18px; }
+    .hero .contenedor > div:first-child { display: contents; }
+    .hero .etiqueta::before { display: none; }
+    .hero .etiqueta, .hero h1 { order: -2; text-align: center; justify-self: center; margin-top: 0; }
+    .hero h1 { margin-top: -8px; }
+    .cifras, .linea { grid-template-columns: 1fr 1fr; }
+    .tm-lista { grid-template-columns: 1fr; }
+    .grid3 { grid-template-columns: 1fr; }
+    header .btn { display: none; }
+    .barra-movil { display: block; }
+    body { padding-bottom: 76px; }
+    section { padding: 60px 0; }
+  }
+  /* Chat con Viernes (IA en desarrollo) */
+  .vb-boton { position: fixed; right: 22px; bottom: 96px; z-index: 60; display: flex; align-items: center; gap: 8px; padding: 10px 16px 10px 10px; border: 0; border-radius: 999px; background: var(--grafito); color: #fff; font-weight: 700; font-size: 14px; font-family: inherit; cursor: pointer; box-shadow: 0 14px 30px -12px rgba(0,0,0,.6); transition: transform .2s; }
+  .vb-boton:hover { transform: translateY(-2px); }
+  .vb-boton img { width: 30px; height: 30px; border-radius: 50%; background: #fff; padding: 4px; object-fit: contain; }
+  .vb-panel { position: fixed; right: 22px; bottom: 96px; z-index: 61; width: 370px; max-width: calc(100vw - 32px); height: 540px; max-height: calc(100vh - 130px); display: none; flex-direction: column; background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 30px 70px -20px rgba(0,0,0,.45); border: 1px solid var(--borde); }
+  .vb-panel.abierto { display: flex; }
+  .vb-cab { display: flex; align-items: center; gap: 10px; padding: 14px 16px; background: var(--grafito); color: #fff; }
+  .vb-cab img { width: 36px; height: 36px; border-radius: 50%; background: #fff; padding: 5px; object-fit: contain; }
+  .vb-cab b { display: block; font-size: 15px; } .vb-cab small { font-size: 12px; color: #c9ced6; }
+  .vb-cab button { margin-left: auto; background: rgba(255,255,255,.12); color: #fff; border: 0; width: 32px; height: 32px; border-radius: 50%; font-size: 18px; cursor: pointer; }
+  .vb-aviso { font-size: 11.5px; color: var(--suave); background: var(--naranja-suave); padding: 8px 14px; line-height: 1.4; }
+  .vb-mensajes { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; background: var(--fondo); }
+  .vb-msj { max-width: 86%; padding: 10px 13px; border-radius: 16px; font-size: 14px; line-height: 1.5; white-space: pre-wrap; word-wrap: break-word; }
+  .vb-msj.viernes { background: #fff; border: 1px solid var(--borde); color: var(--tinta); border-bottom-left-radius: 4px; }
+  .vb-msj.usuario { align-self: flex-end; background: var(--naranja); color: #fff; border-bottom-right-radius: 4px; }
+  .vb-msj a { color: var(--turquesa); font-weight: 700; }
+  .vb-sug { display: flex; flex-wrap: wrap; gap: 6px; }
+  .vb-sug button { border: 1px solid var(--borde); background: #fff; border-radius: 999px; padding: 7px 11px; font-weight: 600; font-size: 12.5px; font-family: inherit; color: var(--tinta); cursor: pointer; }
+  .vb-sug button:hover { border-color: var(--naranja); }
+  .vb-form { display: flex; gap: 8px; padding: 10px; border-top: 1px solid var(--borde); background: #fff; }
+  .vb-form input { flex: 1; min-width: 0; border: 1.5px solid var(--borde); border-radius: 12px; padding: 11px 12px; font-size: 15px; font-family: inherit; outline: none; }
+  .vb-form input:focus { border-color: var(--naranja); }
+  .vb-form button { border: 0; border-radius: 12px; background: var(--naranja); color: #fff; font-weight: 800; padding: 0 16px; cursor: pointer; font-family: inherit; }
+  .vb-wa .ico-wa { width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px; }
+  .vb-wa { display: block; text-align: center; font-size: 13px; font-weight: 700; padding: 9px; background: #25d366; color: #fff; }
+  @media (max-width: 560px) {
+    .tm-lista { grid-template-columns: 1fr; }
+    .tm-mod ul { padding-left: 64px; }
+    .mosaico { grid-template-columns: 1fr; }
+    .vb-boton { right: 14px; bottom: 84px; padding: 8px 14px 8px 8px; }
+    .vb-panel { right: 12px; left: 12px; bottom: 12px; top: 70px; width: auto; max-width: none; height: auto; max-height: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } .revelar { opacity: 1; transform: none; } }
+  @media (max-width: 900px) { .vb-boton { bottom: 92px; } }
+</style>
+</head>
+<body>
+
+<div class="urgencia">🎓 Solo <b>hasta el 15 de diciembre</b>: suma la <b>certificación del Colegio de Estadísticos del Perú</b>, válida a nivel nacional (programa completo S/ 350).</div>
+
+<header>
+  <div class="contenedor">
+    <a class="marca" href="https://academiacodium.com"><img src="logo.png" alt="Academia Codium"><div><b>Academia Codium</b><small>LATAM</small></div></a>
+    <a class="btn btn-wa js-wa" data-cta="cabecera" href="#">💬 Separar mi vacante</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="contenedor">
+    <div>
+      <span class="etiqueta">Ruta del Analista de Datos · Inicia el 15 de diciembre</span>
+      <h1>Conviértete en <em>Analista de Datos</em> + <span class="ia">IA con Claude</span> en 3 meses, con proyectos reales en tu portafolio</h1>
+      <p class="sub">Excel, Power BI, Python, SQL e Inteligencia Artificial con Claude. Clases en vivo de lunes a viernes por la noche, desde cero y con grabaciones ilimitadas.</p>
+      <div class="chips"><span class="chip">🎥 90 horas en vivo</span><span class="chip">🏅 13 certificaciones</span><span class="chip">📁 Proyectos reales</span><span class="chip">🤖 Clases de IA</span></div>
+      <div class="precio-caja">
+        <div class="precio js-precio">S/ 280<small class="js-precio-nota">Todo el programa · S/ 350 con la certificación del Colegio de Estadísticos</small></div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-naranja pulso js-wa" data-cta="portada" href="#">Quiero separar mi vacante</a>
+        <a class="btn btn-borde" href="#temario">Ver temario</a>
+      </div>
+      <p class="cuenta-txt">⏳ Empezamos en:</p>
+      <div class="cuenta js-cuenta"><div><b>--</b><span>días</span></div><div><b>--</b><span>horas</span></div><div><b>--</b><span>min</span></div><div><b>--</b><span>seg</span></div></div>
+    </div>
+    <div class="video">
+      <video id="videoPortada" src="video-ruta.mp4" poster="video-ruta.jpg" autoplay muted loop playsinline preload="auto"></video>
+      <button type="button" id="botonSonido">🔊 Toca para escuchar</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="contenedor">
+    <span class="etiqueta">Por qué Academia Codium</span>
+    <h2 class="revelar">Somos la primera academia de Latinoamérica con un portafolio de proyectos reales</h2>
+    <p class="sub revelar">No solo ves teoría: cada curso termina en un proyecto que puedes mostrar en tu próxima entrevista o aplicar en tu trabajo.</p>
+    <div class="cifras">
+      <div class="cifra revelar"><b>90</b><span>horas de clases en vivo</span></div>
+      <div class="cifra revelar"><b>13</b><span>certificaciones con QR verificable</span></div>
+      <div class="cifra revelar"><b>+530</b><span>dashboards y plantillas de proyectos</span></div>
+      <div class="cifra revelar"><b>3</b><span>meses para cambiar tu perfil profesional</span></div>
+    </div>
+    <div class="grid3">
+      <div class="tarjeta destacada revelar"><span class="sello">SOLO HASTA EL 15/12</span><h3>Certificación del Colegio de Estadísticos del Perú</h3><p>Además de nuestros certificados, si te matriculas hasta el 15 de diciembre puedes sumar la certificación del Colegio de Estadísticos del Perú, válida a nivel nacional, por solo S/ 70 más: S/ 350 el programa completo.</p></div>
+      <div class="tarjeta revelar"><div class="ico">🏅</div><h3>13 certificaciones verificables</h3><p>Certificados emitidos por Academia Codium Latam, cada uno con código QR verificable a nivel internacional.</p></div>
+      <div class="tarjeta revelar"><div class="ico">📁</div><h3>Portafolio de proyectos reales</h3><p>Dashboards y análisis de casos reales de finanzas, ventas, logística y más, listos para mostrar.</p></div>
+      <div class="tarjeta revelar"><div class="ico">🎥</div><h3>En vivo y con grabaciones</h3><p>Clases en vivo de lunes a viernes en horario nocturno. ¿No pudiste conectarte? Tienes la grabación sin límite.</p></div>
+      <div class="tarjeta revelar"><div class="ico">🤖</div><h3>Inteligencia Artificial aplicada</h3><p>Clases de Claude / IA para trabajar más rápido con datos. Y nuestra propia IA, Viernes, resuelve tus dudas 24/7.</p></div>
+      <div class="tarjeta revelar"><div class="ico">🚀</div><h3>Desde cero</h3><p>Empezamos por Excel Básico y avanzamos paso a paso hasta Python y SQL avanzado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="plan" id="plan">
+  <div class="contenedor">
+    <span class="etiqueta">Plan de estudios · hora de Perú</span>
+    <h2 class="revelar">12 cursos en vivo + Inteligencia Artificial</h2>
+    <p class="sub revelar">Del 15 de diciembre de 2026 al 17 de marzo de 2027, de lunes a viernes de 8 a 10 p. m. Feriados sin clase: 24, 25 y 31 de diciembre y 1 de enero.</p>
+    <div class="linea">
+      <div class="curso revelar"><img src="areas/excel.png" alt=""><div><b>Excel Básico</b><span>15/12 – 23/12 · 8–9 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/excel.png" alt=""><div><b>Excel Intermedio</b><span>28/12 – 07/01 · 8–9 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/excel.png" alt=""><div><b>Excel Avanzado</b><span>08/01 – 18/01 · 9–10 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/powerbi.png" alt=""><div><b>Power BI Básico</b><span>28/12 – 07/01 · 9–10 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/powerbi.png" alt=""><div><b>Power BI Intermedio</b><span>08/01 – 18/01 · 8–9 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/powerbi.png" alt=""><div><b>Power BI Avanzado</b><span>19/01 – 27/01 · 8–9 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/python.png" alt=""><div><b>Python Básico</b><span>19/01 – 27/01 · 9–10 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/python.png" alt=""><div><b>Python Intermedio</b><span>28/01 – 05/02 · 9–10 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/python.png" alt=""><div><b>Python Avanzado</b><span>08/02 – 16/02 · 9–10 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/sql.png" alt=""><div><b>SQL Básico</b><span>17/02 – 25/02 · 8–9 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/sql.png" alt=""><div><b>SQL Intermedio</b><span>26/02 – 08/03 · 8–9 p. m.</span></div></div>
+      <div class="curso revelar"><img src="areas/sql.png" alt=""><div><b>SQL Avanzado</b><span>09/03 – 17/03 · 8–9 p. m.</span></div></div>
+    </div>
+    <div class="curso revelar" style="margin-top:14px; max-width:520px"><img src="areas/claude.png" alt=""><div><b>Claude / Inteligencia Artificial</b><span>Sábados 9, 16 y 23 de enero · 10 a. m. – 12 p. m.</span></div></div>
+  </div>
+</section>
+
+<section class="temario" id="temario">
+  <div class="contenedor">
+    <span class="etiqueta">Temario detallado</span>
+    <h2 class="revelar">Esto es lo que aprenderás, módulo por módulo</h2>
+    <p class="sub revelar">Cada curso tiene 7 módulos y termina con un proyecto real y su certificación. Elige un curso y toca cada módulo para ver los temas.</p>
+    <div class="tm-areas" role="group" aria-label="Curso"></div>
+    <div class="tm-niveles" role="group" aria-label="Nivel"></div>
+    <div class="tm-lista"></div>
+    <div class="tm-pie">
+      <a class="btn btn-borde" href="temario-ruta-analista.pdf" target="_blank" rel="noopener" data-temario-pdf>📄 Descargar temario completo (PDF)</a>
+      <a class="btn btn-wa js-wa" data-cta="temario" href="#">Tengo dudas sobre el temario</a>
+    </div>
+  </div>
+</section>
+
+<section class="proyectos">
+  <div class="contenedor">
+    <span class="etiqueta" style="color:var(--turquesa-claro)">Portafolio</span>
+    <h2 class="revelar">Terminas con proyectos que puedes mostrar</h2>
+    <p class="sub revelar">Accedes a más de 530 dashboards y plantillas de Codium Projects para practicar con casos reales de empresas.</p>
+    <div class="mosaico">
+      <a class="proyecto revelar" href="https://projects.academiacodium.com/resources/57pw-pc-018-dashboard-ejecutivo-de-partes-diarios-de-obra-mano-de-obra-seguridad-y-materiales" target="_blank" rel="noopener">
+        <video src="portafolio/57pw.mp4" poster="portafolio/57pw.jpg" muted loop playsinline preload="none" aria-label="Dashboard de obras: mano de obra, seguridad y materiales"></video>
+        <span><b>Dashboard de obras: mano de obra, seguridad y materiales</b><small>Power BI · ver proyecto ↗</small></span>
+      </a>
+      <a class="proyecto revelar" href="https://projects.academiacodium.com/resources/62pw-rrhh-020-dashboard-integral-de-gestion-control-y-analisis-estrategico-del-talento-y-recursos-humanos" target="_blank" rel="noopener">
+        <video src="portafolio/62pw.mp4" poster="portafolio/62pw.jpg" muted loop playsinline preload="none" aria-label="Dashboard de Recursos Humanos y talento"></video>
+        <span><b>Dashboard de Recursos Humanos y talento</b><small>Power BI · ver proyecto ↗</small></span>
+      </a>
+      <a class="proyecto revelar" href="https://projects.academiacodium.com/resources/58pw-cc-019-dashboard-ejecutivo-de-gestion-de-reclamos-y-quejas-de-calidad-del-cliente" target="_blank" rel="noopener">
+        <video src="portafolio/58pw.mp4" poster="portafolio/58pw.jpg" muted loop playsinline preload="none" aria-label="Dashboard de reclamos y calidad del cliente"></video>
+        <span><b>Dashboard de reclamos y calidad del cliente</b><small>Power BI · ver proyecto ↗</small></span>
+      </a>
+      <a class="proyecto revelar" href="https://projects.academiacodium.com/resources/68pw-edu-019-dashboard-ejecutivo-de-admision-y-marketing-educativo" target="_blank" rel="noopener">
+        <video src="portafolio/68pw.mp4" poster="portafolio/68pw.jpg" muted loop playsinline preload="none" aria-label="Dashboard de admisión y marketing educativo"></video>
+        <span><b>Dashboard de admisión y marketing educativo</b><small>Power BI · ver proyecto ↗</small></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="contenedor valor">
+    <div class="revelar">
+      <span class="etiqueta">Todo lo que incluye</span>
+      <h2>Una inversión que se paga sola</h2>
+      <ul>
+        <li>12 cursos en vivo + 3 clases de Inteligencia Artificial</li>
+        <li>90 horas de clases y grabaciones ilimitadas</li>
+        <li>13 certificaciones con QR verificable</li>
+        <li>Opcional: certificación del Colegio de Estadísticos del Perú (+S/ 70, solo hasta el 15/12)</li>
+        <li>Portafolio de proyectos reales</li>
+        <li>Campus virtual y asistente con IA 24/7</li>
+      </ul>
+    </div>
+    <div class="caja-precio revelar">
+      <div class="precio js-precio">S/ 280<small class="js-precio-nota">Todo el programa · S/ 350 con la certificación del Colegio de Estadísticos</small></div>
+      <p class="detalle">Equivale a <b class="js-por-hora">S/ 3.11</b> por hora de clase en vivo.<br>Paga con Yape, Plin o transferencia.</p>
+      <a class="btn btn-naranja pulso js-wa" data-cta="precio" href="#">Separar mi vacante por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="plan">
+  <div class="contenedor" style="max-width:860px">
+    <span class="etiqueta">Preguntas frecuentes</span>
+    <h2>Resolvemos tus dudas</h2>
+    <details><summary>¿Necesito saber algo antes de empezar?</summary><p>No. La ruta empieza en Excel Básico y avanza paso a paso. Solo necesitas una computadora e internet.</p></details>
+    <details><summary>¿Y si no puedo conectarme a una clase?</summary><p>Todas las clases quedan grabadas y tienes acceso ilimitado a las grabaciones en tu campus virtual.</p></details>
+    <details><summary>¿Qué certificados recibo?</summary><p>13 certificaciones emitidas por Academia Codium Latam, cada una con código QR verificable a nivel internacional. Si te matriculas hasta el 15 de diciembre, puedes sumar la certificación del Colegio de Estadísticos del Perú: el programa con esa certificación cuesta S/ 350 (S/ 280 sin ella).</p></details>
+    <details><summary>¿Cuáles son los horarios?</summary><p>Lunes a viernes de 8 a 10 p. m. (hora de Perú), según el curso, y las clases de IA los sábados de enero de 10 a. m. a 12 p. m.</p></details>
+    <details><summary>¿Cómo pago? ¿Hay facilidades?</summary><p>Puedes pagar con Yape, Plin o transferencia, y tenemos facilidades de pago. Escríbenos por WhatsApp y un asesor te explica las opciones.</p></details>
+    <details><summary>¿Es solo para Perú?</summary><p>Es 100% online: puedes estudiar desde cualquier país de Latinoamérica. Los horarios están en hora de Perú.</p></details>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="contenedor">
+    <h2>Las clases empiezan el 15 de diciembre</h2>
+    <p class="sub" style="margin-inline:auto; color:#d4f3ef">Separa tu vacante hoy. Hasta el 15/12 puedes sumar la certificación del Colegio de Estadísticos del Perú.</p>
+    <div class="cuenta js-cuenta" style="margin-top:26px"><div><b>--</b><span>días</span></div><div><b>--</b><span>horas</span></div><div><b>--</b><span>min</span></div><div><b>--</b><span>seg</span></div></div>
+    <a class="btn btn-naranja pulso js-wa" data-cta="cierre" href="#" style="margin-top:28px">💬 Quiero separar mi vacante</a>
+  </div>
+</section>
+
+<footer>© <span id="anio"></span> Academia Codium Latam · Educación en datos e Inteligencia Artificial · <a href="https://academiacodium.com" style="text-decoration:underline">academiacodium.com</a></footer>
+
+<div class="barra-movil"><a class="btn btn-wa js-wa" data-cta="barra-movil" href="#">💬 Separar mi vacante por WhatsApp</a></div>
+
+<!-- Chat con Viernes: la IA de Academia Codium responde dudas de la ruta -->
+<button class="vb-boton" id="vbBoton" type="button" aria-label="Abrir chat con Viernes"><img src="logo.png" alt="">Pregúntale a Viernes</button>
+<div class="vb-panel" id="vbPanel" role="dialog" aria-label="Chat con Viernes">
+  <div class="vb-cab"><img src="logo.png" alt=""><div><b>Viernes · IA de Codium</b><small>Responde al instante</small></div><button type="button" id="vbCerrar" aria-label="Cerrar chat">×</button></div>
+  <div class="vb-aviso">🤖 Soy Viernes, la IA de Academia Codium. Te ayudo con dudas de la Ruta del Analista de Datos.</div>
+  <div class="vb-mensajes" id="vbMensajes"></div>
+  <form class="vb-form" id="vbForm"><input id="vbTexto" maxlength="300" autocomplete="off" placeholder="Escribe tu consulta…" aria-label="Tu consulta"><button type="submit">Enviar</button></form>
+  <a class="vb-wa js-wa" data-cta="chat" href="#">💬 Hablar con un asesor por WhatsApp</a>
+</div>
+
+<script>
+  (function () {
+    var C = window.CAMPANA;
+    var qs = new URLSearchParams(location.search);
+    // Origen de la visita (anuncio): ?src=meta-video1 o los utm de Google/Meta
+    var origen = (qs.get("src") || qs.get("utm_campaign") || qs.get("utm_source") || C.origen || "web").replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 30) || "web";
+    try { if (qs.get("src") || qs.get("utm_campaign") || qs.get("utm_source")) localStorage.setItem("codium_origen", origen); else origen = localStorage.getItem("codium_origen") || origen; } catch (e) {}
+
+    // Precio desde la configuración
+    document.querySelectorAll(".js-precio").forEach(function (el) {
+      el.firstChild.nodeValue = C.precio;
+      var n = el.querySelector(".js-precio-nota"); if (n) n.textContent = C.precioNota;
+    });
+    var num = parseFloat(String(C.precio).replace(/[^0-9.]/g, ""));
+    document.querySelectorAll(".js-por-hora").forEach(function (el) { if (num) el.textContent = "S/ " + (num / 90).toFixed(2); });
+
+    // WhatsApp con el código de origen (así Kommo y Viernes saben qué anuncio trajo al alumno)
+    function enlaceWA(cta) {
+      var texto = "Hola, quiero separar mi vacante en la Ruta del Analista de Datos que inicia el 15 de diciembre. (ref: RUTA-" + origen + ")";
+      return "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(texto);
+    }
+
+    // Temario detallado: cursos → niveles → módulos (datos del PDF de temarios)
+    var TEMARIO = {"excel":{"nombre":"Excel","icono":"areas/excel.png","niveles":[["Básico",[["Introducción Práctica a Excel y Fórmulas Básicas con IA",["Entorno de trabajo de Excel","Creación y edición de hojas de cálculo","Operaciones básicas: suma, resta, multiplicación y división","Referencias de celdas y autofill","Formato de celdas, filas y columnas","Práctica: hoja de control de gastos"]],["Funciones Básicas para el Análisis de Datos",["Base de datos de ventas generada con IA","SUMA, PROMEDIO, MAX, MIN y CONTAR","Funciones de fecha y hora","Validación de datos y listas desplegables","Organización de información en tablas","Práctica: control de ventas e indicadores básicos"]],["Gestión y Organización de Datos",["Creación y formato de tablas","Ordenamiento de datos","Filtros automáticos y avanzados","Búsqueda y localización de información","Formato condicional","Práctica: base de datos de clientes generada con IA"]],["Visualización de Información",["Base de datos de inventario de productos","Segmentadores básicos","Reportes visuales (gráfico de pastel, barras, etc.)","Presentación de información para la toma de decisiones","Práctica: reporte de ventas"]],["Proyecto Integrador de Excel",["Base de datos de una necesidad real creada con IA","Fórmulas, formatos y filtros","Gráficos para el análisis de información","Revisión del proyecto con el docente","Práctica: entrega de tu primer proyecto en Excel"]],["Tablas Dinámicas y Análisis de Datos",["Introducción a las tablas dinámicas","Creación y configuración de tablas dinámicas","Segmentación con filtros dinámicos","Gráficos dinámicos","Análisis de grandes volúmenes de información","Práctica: reporte con tablas dinámicas"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]],["Intermedio",[["Funciones de Búsqueda y Referencia con IA",["Bases de datos empresariales generadas con IA","BUSCARV, BUSCARX e INDICE + COINCIDIR","Búsqueda de información entre múltiples tablas","Funciones de referencia en casos empresariales","Práctica: buscador de productos y clientes"]],["Funciones Lógicas y Validación de Datos",["SI, SI.CONJUNTO, Y, O y SI.ERROR","Validaciones avanzadas y listas dependientes","Respuestas automáticas según condiciones de negocio","Reglas para el control de procesos","Práctica: sistema de evaluación automatizado"]],["Desarrollo de Kardex e Inventarios",["Base de datos de inventario generada con IA","Kardex de entradas y salidas","Control de stock con fórmulas y validaciones","Alertas de inventario mínimo con formato condicional","Práctica: Kardex automatizado en Excel"]],["Automatización con Macros",["Automatización de procesos en Excel","Grabación y edición de macros básicas","Automatización de tareas repetitivas","Macros en botones y formularios simples","Práctica: reportes automatizados con macros"]],["Proyecto Integrador de Automatización",["Solución empresarial con Inteligencia Artificial","Funciones avanzadas, validaciones y automatizaciones","Formularios y controles para el usuario final","Revisión del proyecto con el docente","Práctica: entrega de tu primer sistema automatizado"]],["Dashboard Ejecutivo con Tablas Dinámicas",["Tablas dinámicas avanzadas","Segmentadores y líneas de tiempo","Dashboard interactivo","Gráficos dinámicos para análisis gerencial","Práctica: dashboard ejecutivo con tablas dinámicas"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]],["Avanzado",[["Planificación de Dashboards con IA",["Bases de datos empresariales generadas con IA","Indicadores clave (KPIs) para dashboards ejecutivos","Estructura de datos para análisis y visualización","Métricas por área: ventas, RRHH, finanzas o inventarios","Práctica: estructura de un dashboard empresarial"]],["Construcción de Dashboards Interactivos",["Interfaces profesionales en Excel","Gráficos avanzados para análisis visual","Tarjetas de indicadores (KPIs)","Paneles interactivos para la toma de decisiones","Práctica: dashboard comercial interactivo"]],["Segmentación y Análisis Dinámico",["Tablas dinámicas avanzadas para dashboards","Segmentadores y líneas de tiempo","Varias tablas dinámicas en un solo dashboard","Filtros automáticos para análisis dinámico","Práctica: dashboard con segmentación avanzada"]],["Dashboards Gerenciales por Área (a tu elección)",["Ventas y comercial","Recursos humanos","Finanzas y contabilidad","Inventario y logística","Práctica: dashboard del área que tú elijas"]],["Proyecto Integrador de Dashboard Profesional",["Base de datos empresarial generada con IA","KPIs estratégicos para la toma de decisiones","Dashboard interactivo con visualizaciones","Revisión del proyecto con el docente","Práctica: entrega de tu dashboard en Excel"]],["Optimización y Presentación Ejecutiva",["Buenas prácticas de diseño y experiencia de usuario","Rendimiento de dashboards complejos","Actualizaciones automáticas con tablas dinámicas y conexiones","Presentación ejecutiva y gerencial","Práctica: validación del proyecto final"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]]]},"powerbi":{"nombre":"Power BI","icono":"areas/powerbi.png","niveles":[["Básico",[["Descarga e Instalación de Power BI",["Descarga de Power BI desde Microsoft","Instalación en Windows y en Mac (máquina virtual)","Bases de datos generadas con IA","Primera importación de datos con Power Query","Ejercicio práctico"]],["Conexión y Carga de Datos",["Limpieza e importación con Power Query","Análisis de la base de datos generada con IA","Tu primera tabla en Power BI","Primeros visuales: pastel, barras y líneas","Segmentadores y filtros","Ejercicio práctico"]],["Modelamiento de Datos",["Bases de datos relacionadas generadas con IA","Relaciones entre tablas: uno a uno, uno a muchos y muchos a muchos","Modelado de datos en Power BI","Llaves y validación de relaciones","Práctica: modelo de datos relacional"]],["Visualizaciones e Informes",["Líneas, barras, anillos, mapas, mapas de árbol y tarjetas","Personalización: colores, títulos, etiquetas y estilos","Filtros, segmentadores y jerarquías","Dashboards con múltiples visualizaciones","Práctica: dashboard interactivo con datos de IA"]],["Proyecto Integrador: tu Primer Dashboard",["Base de datos de tu área de interés creada con IA","Dashboard con modelado, DAX y visualizaciones","Revisión del proyecto con el docente","Práctica: entrega de tu primer dashboard"]],["Introducción a DAX",["Fundamentos de DAX","Columnas calculadas vs. medidas","SUM, AVERAGE, COUNT y DISTINCTCOUNT","Funciones de texto y fecha","Medidas para indicadores de negocio"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]],["Intermedio",[["Introducción a DAX y KPIs con IA",["Medidas, columnas y tablas calculadas","Contexto de fila y contexto de filtro","Variables (VAR) para optimizar fórmulas","IA para desarrollar medidas DAX","Práctica: métricas empresariales con contextos"]],["Agregación y Filtrado Avanzado",["CALCULATE para modificar contextos","FILTER en análisis personalizados","ALL, ALLEXCEPT y REMOVEFILTERS","Indicadores dinámicos según los filtros","Práctica: KPIs dinámicos con filtros avanzados"]],["Inteligencia de Tiempo con DAX",["Tablas calendario","DATEADD, SAMEPERIODLASTYEAR y PREVIOUSMONTH","Comparación mensual, trimestral y anual","Crecimiento y variación porcentual","Práctica: ventas y tendencias en el tiempo"]],["Funciones Avanzadas y Análisis Empresarial",["IF, SWITCH y operadores lógicos","Iteradoras: SUMX, AVERAGEX y COUNTX","Segmentación y clasificación dinámica","Métricas de RRHH, finanzas y operaciones","Práctica: indicadores de desempeño empresarial"]],["Proyecto Integrador con DAX",["Base de datos empresarial generada con IA","Modelo analítico orientado a indicadores","DAX en dashboards interactivos con IA","Validación de métricas para decidir","Práctica: entrega de tu dashboard con medidas DAX"]],["Optimización de Modelos y Métricas Complejas",["Medidas acumuladas y porcentajes de participación","Ranking dinámico con RANKX","Top N y categorías destacadas","Apoyo del docente para tu proyecto final"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]],["Avanzado",[["Optimización de Modelos y Rendimiento",["Modelos más livianos y eficientes","IA para medidas DAX complejas","Tablas agregadas","Cuellos de botella en reportes","Práctica: modelo de gestión de planillas (RRHH)"]],["DAX Avanzado para Análisis Empresarial",["SUMX, AVERAGEX y RANKX avanzados","Acumulados, porcentajes y rankings dinámicos","Segmentación y clasificación avanzada","Métricas comparativas y tendencias","Práctica: KPIs avanzados"]],["Integración de Python en Power BI",["Configurar Python en Power BI Desktop","Importar y transformar datos con scripts","Automatizar limpieza y preparación","Visualizaciones complementarias con Python","Práctica: transformación automatizada con Python"]],["Power Query y Transformaciones Avanzadas",["Parámetros y consultas avanzadas","Combinar fuentes locales y en la nube","Funciones personalizadas","Automatizar transformaciones repetitivas","Práctica: flujo avanzado de transformación"]],["Proyecto Integrador de Analítica Avanzada",["Datasets empresariales generados con IA","Dashboards ejecutivos con métricas avanzadas","DAX avanzado y transformaciones automatizadas","Revisión del proyecto con el docente"]],["Publicación y Microsoft Fabric",["Microsoft Fabric y Power BI","Publicar reportes desde Power BI Desktop","Dashboards publicados en la web","Workspaces y colaboración","Práctica: publicar tu dashboard (opcional)"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]]]},"python":{"nombre":"Python","icono":"areas/python.png","niveles":[["Básico",[["Google Colab y Primeros Pasos en Python",["Entorno de trabajo de Google Colab","Variables y tipos de datos","Operaciones matemáticas y manejo de texto","print(), input() y len()","Práctica: calculadora básica"]],["Estructuras de Control y Automatización Básica",["Condicionales (if, elif y else)","Ciclos (for y while)","Automatizar tareas sencillas","Escenarios empresariales básicos","Práctica: sistema simple de cálculo de ventas"]],["Listas, Diccionarios y Manejo de Datos",["Listas","Diccionarios","Búsqueda, edición y organización de datos","Estructuras de datos en casos prácticos","Práctica: registro básico de productos"]],["Introducción al Análisis de Datos con Pandas",["La librería Pandas","Leer archivos Excel y CSV en Google Colab","Exploración básica de datos","Filtrado simple","Práctica: análisis de una base generada con IA"]],["Proyecto Integrador de Python Básico",["Base de datos creada con IA","Variables, estructuras de control y datos","Análisis básico con Python","Revisión del proyecto con el docente","Práctica: entrega de tu primer proyecto en Python"]],["Automatización Básica de Procesos",["Lectura automática de archivos Excel","Procesamiento de información con Python","Reportes simples automatizados","Automatizar tareas repetitivas","Práctica: reporte automatizado"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]],["Intermedio",[["Generación y Preparación de Datos con IA",["Bases de datos empresariales generadas con IA","Importar Excel y CSV en Google Colab","Estructuras de datos con Pandas","Errores e inconsistencias en los datos","Práctica: preparar una base para análisis"]],["Limpieza y Transformación de Datos",["Valores nulos y registros duplicados","Crear y modificar columnas","Conversión de texto, números y fechas","Automatizar la limpieza","Práctica: depurar una base generada con IA"]],["Análisis de Datos con Pandas",["Filtrado y segmentación avanzada","Agrupación con groupby()","Indicadores y métricas empresariales","IA para diseñar consultas y análisis","Práctica: ventas, inventarios o RRHH"]],["Visualización de Datos para la Toma de Decisiones",["Gráficos de barras, líneas y pastel","Visualizaciones para reportes profesionales","Indicadores y tendencias","Reportes visuales para el negocio","Práctica: reporte gráfico empresarial"]],["Proyecto Integrador de Análisis de Datos",["Base de datos empresarial generada con IA","Limpieza, transformación y análisis","Visualizaciones para decidir","Revisión del proyecto con el docente","Práctica: entrega de tu proyecto de análisis"]],["Automatización de Procesos con Python",["Tareas repetitivas en archivos Excel","Reportes y resúmenes automáticos","Procesamiento masivo con scripts","IA para optimizar automatizaciones","Práctica: solución de automatización empresarial"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]],["Avanzado",[["Análisis Avanzado de Datos con IA",["Bases de datos complejas generadas con IA","Análisis descriptivo para decidir","Indicadores y métricas con Python","IA para optimizar consultas y cálculos","Práctica: reporte analítico empresarial"]],["Visualización Profesional de Datos",["Gráficos avanzados con Matplotlib y Pandas","Reportes para ventas, RRHH, finanzas e inventarios","Paneles de análisis en Google Colab","Tendencias y comportamiento de datos","Práctica: dashboard analítico en Python"]],["Automatización de Reportes Empresariales",["Consolidación automática de datos","Reportes en Excel generados con Python","Indicadores y resúmenes ejecutivos","IA para flujos de trabajo repetitivos","Práctica: sistema automatizado de reportes"]],["Integración de Múltiples Fuentes de Datos",["Combinar varios archivos Excel y CSV","Consolidar información de distintas áreas","Preparar datos para análisis integrados","Automatizar la integración con Python","Práctica: consolidación de información empresarial"]],["Proyecto Integrador de Analítica y Automatización",["Base de datos empresarial generada con IA","Limpieza, análisis y automatización","Reportes y visualizaciones para decidir","Revisión del proyecto con el docente","Práctica: entrega del proyecto integrador"]],["Optimización y Presentación de Proyectos",["Documentación de proyectos en Google Colab","Scripts más rápidos","Presentación de resultados analíticos","Preparación para la sustentación","Práctica: mejora de tu proyecto final"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]]]},"sql":{"nombre":"SQL Server","icono":"areas/sql.png","niveles":[["Básico",[["Instalación e Introducción a SQL Server",["Instalación de Microsoft SQL Server","Instalación de SQL Server Management Studio (SSMS)","Entorno de trabajo y herramientas","Conexión al servidor y exploración de bases","Práctica: tus primeras consultas SQL"]],["Creación y Gestión de Bases de Datos",["Bases de datos generadas con apoyo de IA","Crear bases de datos en SQL Server","Crear y administrar tablas","Tipos de datos y estructura de registros","Práctica: base de ventas o inventario"]],["Consultas Básicas con SQL",["SELECT para consultar información","Filtrado con WHERE","Ordenamiento con ORDER BY","Operadores lógicos y de comparación","Práctica: consultas sobre una base empresarial"]],["Manipulación de Datos",["INSERT","UPDATE","DELETE","Buenas prácticas de gestión de información","Práctica: mantenimiento de una base empresarial"]],["Proyecto Integrador de Base de Datos",["Base de datos empresarial generada con IA","Tablas y carga de información","Consultas y manipulación de registros","Revisión del proyecto con el docente","Práctica: base de datos funcional"]],["Relaciones entre Tablas y Consultas",["Llaves primarias (Primary Key)","Llaves foráneas (Foreign Key)","Relación entre múltiples tablas","INNER JOIN y LEFT JOIN","Práctica: base relacional de clientes y ventas"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]],["Intermedio",[["Consultas Avanzadas y Análisis de Datos",["Bases de datos empresariales generadas con IA","SELECT avanzado para análisis","SUM, AVG, COUNT, MIN y MAX","GROUP BY y HAVING","Práctica: ventas e indicadores empresariales"]],["Consultas Relacionales Avanzadas",["INNER, LEFT, RIGHT y FULL JOIN","Varias tablas en una misma consulta","Reportes con varias fuentes de datos","Optimización de consultas relacionales","Práctica: reportes de clientes, productos y ventas"]],["Subconsultas y Vistas",["Subconsultas","Subconsultas para filtros y análisis avanzados","Vistas (Views) para simplificar consultas","Vistas para reportes recurrentes","Práctica: vistas para análisis empresarial"]],["Procedimientos Almacenados y Automatización",["Stored Procedures","Crear y ejecutar procedimientos","Parámetros en procedimientos","Automatizar tareas frecuentes","Práctica: procedimientos para gestión de información"]],["Proyecto Integrador de Bases de Datos",["Base de datos empresarial generada con IA","Consultas avanzadas, vistas y procedimientos","Optimización de consultas","Revisión del proyecto con el docente","Práctica: entrega del proyecto intermedio"]],["Funciones y Triggers",["Funciones definidas por el usuario","Funciones para cálculos personalizados","Triggers (disparadores)","Acciones automáticas con triggers","Práctica: funciones y triggers para procesos empresariales"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]],["Avanzado",[["Optimización y Rendimiento de Consultas",["Bases de datos empresariales generadas con IA","Consultas de alto consumo","Índices para mejorar el rendimiento","Buenas prácticas en SQL empresarial","Práctica: optimizar reportes y consultas"]],["Diseño Profesional de Bases de Datos",["Modelado relacional avanzado","Normalización para entornos empresariales","Estructuras para grandes volúmenes","IA para planificar modelos de datos","Práctica: base de datos empresarial optimizada"]],["Automatización de Procesos con SQL Server",["Procedimientos almacenados avanzados","Funciones y triggers en procesos de negocio","Control y seguimiento de operaciones","Procesos automatizados de gestión","Práctica: automatizar un proceso de negocio"]],["Integración de SQL Server con Power BI y Python",["Conexión de SQL Server con Power BI","Datos para dashboards empresariales","Conexión de SQL Server con Python","Flujo entre bases de datos y herramientas analíticas","Práctica: análisis con SQL Server y Power BI"]],["Proyecto Integrador de Bases de Datos Empresariales",["Base de datos empresarial generada con IA","Optimización, automatización e integración","Soluciones para el análisis y la toma de decisiones","Revisión del proyecto con el docente","Práctica: entrega del proyecto avanzado"]],["Seguridad, Respaldos y Administración",["Usuarios en SQL Server","Permisos y roles de acceso","Copias de seguridad (Backup)","Restauración (Restore)","Práctica: seguridad y recuperación de información"]],["Sustentación de Proyecto Final y Certificación",["Presentación y revisión de tu proyecto final","Retroalimentación y resolución de consultas finales","Certificación y entrega de constancias"]]]]]},"ia":{"nombre":"IA con Claude","icono":"areas/claude.png","niveles":[["Especialización",[["Fundamentos de la IA para Analistas de Datos",["Evolución de la IA y la IA generativa","IA tradicional, Machine Learning y modelos LLM","IA en análisis de datos y Business Intelligence","Buenas prácticas y limitaciones","Práctica con un asistente de IA"]],["Diseño de Prompts Efectivos para Análisis de Datos",["Fundamentos del Prompt Engineering","Prompt profesional: rol, contexto, objetivo y formato","Técnicas para respuestas más precisas","Prompts para automatizar tareas analíticas","Práctica: construcción de prompts"]],["Optimización y Automatización con Prompt Engineering",["Chain of Thought, Few-shot y Zero-shot","Refinamiento iterativo de respuestas","Documentación e informes automáticos","Plantillas reutilizables para proyectos de datos","Caso práctico de un analista de datos"]],["Introducción a Claude Profesional",["Ecosistema y capacidades de Claude","Interfaz, proyectos y organización","Análisis de documentos y archivos","Contenido y asistencia profesional","Casos de uso en análisis de datos"]],["Claude Cowork para Analistas de Datos",["Claude Cowork y archivos locales","Limpieza y organización de datasets","Reportes y dashboards","Automatización de análisis recurrentes","Conectores: Google Drive, bases de datos, APIs y MCP"]],["Claude Desktop para Excel y Productividad",["Instalación de Claude Desktop con acceso al equipo","Claude conectado a archivos, carpetas y Excel","Dashboards en Excel con lenguaje natural","Organizar archivos, generar reportes y enviar correos"]],["Casos Prácticos con Claude Desktop",["Prompts para automatizar análisis en Excel","Dashboards profesionales con Claude conectado al PC","Reportes, documentos y carpetas automatizados","Flujos de productividad para analistas"]],["Proyecto Integrador y Portafolio Profesional",["Presentación profesional de tu proyecto","Retroalimentación y mejora","Certificación y cierre del programa"]]]]]}};
+    var tmA = document.querySelector(".tm-areas"), tmN = document.querySelector(".tm-niveles"), tmL = document.querySelector(".tm-lista");
+    var tmArea = "excel", tmNivel = 0;
+    function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+    function tmPintar() {
+      tmA.innerHTML = Object.keys(TEMARIO).map(function (k) {
+        return '<button type="button" data-a="' + k + '" aria-pressed="' + (k === tmArea) + '"><img src="' + TEMARIO[k].icono + '" alt="">' + esc(TEMARIO[k].nombre) + '</button>';
+      }).join("");
+      var niveles = TEMARIO[tmArea].niveles;
+      tmN.innerHTML = niveles.length > 1 ? niveles.map(function (n, i) {
+        return '<button type="button" data-n="' + i + '" aria-pressed="' + (i === tmNivel) + '">' + esc(n[0]) + '</button>';
+      }).join("") : "";
+      tmL.innerHTML = niveles[tmNivel][1].map(function (m, i) {
+        return '<details class="tm-mod"' + (i === 0 ? " open" : "") + '><summary><span class="tm-num"><span><small>MÓDULO</small>' + ("0" + (i + 1)).slice(-2) + '</span></span>' + esc(m[0]) + '</summary><ul>' +
+          m[1].map(function (t) { return '<li' + (/^Práctica|^Ejercicio|^Caso práctico/.test(t) ? ' class="practica"' : "") + '>' + esc(t) + '</li>'; }).join("") + '</ul></details>';
+      }).join("");
+    }
+    tmA.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; tmArea = b.dataset.a; tmNivel = 0; tmPintar(); });
+    tmN.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; tmNivel = +b.dataset.n; tmPintar(); });
+    tmPintar();
+    var pdf = document.querySelector("[data-temario-pdf]");
+    if (pdf) pdf.addEventListener("click", function () { try { if (window.fbq) fbq("track", "ViewContent", { content_name: "Temario Ruta" }); } catch (e) {} });
+
+    // Logo de WhatsApp en todos los botones que llevan al chat de WhatsApp
+    var LOGO_WA = '<svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.43 9.43 0 0 1-4.8-1.32l-.35-.21-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44a9.38 9.38 0 0 1 6.68 2.77 9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.45 9.44zm8.04-17.48A11.3 11.3 0 0 0 12.05.69C5.78.69.68 5.79.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.65l6.04-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.89-3.34-8.04z"/></svg>';
+    document.querySelectorAll(".js-wa").forEach(function (a) {
+      if (!a.querySelector(".ico-wa")) { a.textContent = a.textContent.replace(/^\s*💬\s*/, ""); a.insertAdjacentHTML("afterbegin", LOGO_WA); }
+    });
+    document.querySelectorAll(".js-wa").forEach(function (a) {
+      a.href = enlaceWA(a.dataset.cta); a.target = "_blank"; a.rel = "noopener";
+      a.addEventListener("click", function () {
+        try { if (window.fbq) fbq("track", "Contact", { content_name: "Ruta Analista", cta: a.dataset.cta }); } catch (e) {}
+        try { if (window.gtag) { gtag("event", "generate_lead", { origen: origen, cta: a.dataset.cta });
+              if (C.googleAdsConversion) gtag("event", "conversion", { send_to: C.googleAdsConversion }); } } catch (e) {}
+      });
+    });
+
+    // Cuenta regresiva al inicio de clases
+    var fin = new Date(C.fin).getTime();
+    function tic() {
+      var s = Math.max(0, Math.floor((fin - Date.now()) / 1000));
+      var v = [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60];
+      document.querySelectorAll(".js-cuenta").forEach(function (c) {
+        c.querySelectorAll("b").forEach(function (b, i) { b.textContent = String(v[i]).padStart(2, "0"); });
+      });
+    }
+    tic(); setInterval(tic, 1000);
+
+    // Video: sonido
+    var v = document.getElementById("videoPortada"), b = document.getElementById("botonSonido");
+    b.addEventListener("click", function () { v.muted = !v.muted; if (!v.muted) { v.currentTime = 0; v.play(); } b.textContent = v.muted ? "🔊 Toca para escuchar" : "🔇 Quitar sonido"; });
+
+    // Portafolio: cada video se reproduce solo cuando está a la vista (ahorra datos en el celular)
+    var vids = document.querySelectorAll(".proyecto video");
+    if ("IntersectionObserver" in window) {
+      var ov = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.play().catch(function () {}); } else { e.target.pause(); } });
+      }, { threshold: .4 });
+      vids.forEach(function (v) { ov.observe(v); });
+    }
+
+    // Animación al aparecer
+    var obs = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("visto"); obs.unobserve(e.target); } });
+    }, { threshold: .12 }) : null;
+    document.querySelectorAll(".revelar").forEach(function (el) { obs ? obs.observe(el) : el.classList.add("visto"); });
+    document.getElementById("anio").textContent = new Date().getFullYear();
+
+    // Píxeles (solo si están configurados arriba)
+    if (C.metaPixel) {
+      !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v;
+        s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+      fbq("init", C.metaPixel); fbq("track", "PageView");
+    }
+    if (C.ga4 || C.googleAds) {
+      var g = document.createElement("script"); g.async = true; g.src = "https://www.googletagmanager.com/gtag/js?id=" + (C.ga4 || C.googleAds);
+      document.head.appendChild(g); window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); }; gtag("js", new Date());
+      if (C.ga4) gtag("config", C.ga4); if (C.googleAds) gtag("config", C.googleAds);
+    }
+
+    // Chat con Viernes
+    var API = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? "http://localhost:8765" : "https://viernes-production-1ac3.up.railway.app";
+    var panel = document.getElementById("vbPanel"), caja = document.getElementById("vbMensajes"),
+        form = document.getElementById("vbForm"), entrada = document.getElementById("vbTexto"),
+        boton = document.getElementById("vbBoton"), historial = [], ocupado = false;
+    var MAPA = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" };
+    function seguro(t) { return t.replace(/[&<>"]/g, function (c) { return MAPA[c]; }); }
+    function enlaces(t) { return seguro(t).replace(/(https:\/\/wa\.me\/\d+)/g, '<a href="' + enlaceWA("chat") + '" target="_blank" rel="noopener">WhatsApp</a>'); }
+    function burbuja(rol, texto) { var d = document.createElement("div"); d.className = "vb-msj " + rol; d.innerHTML = enlaces(texto); caja.appendChild(d); caja.scrollTop = caja.scrollHeight; return d; }
+    function inicio() {
+      burbuja("viernes", "¡Hola! Soy Viernes 👋, la IA de Academia Codium. ¿Tienes dudas sobre la Ruta del Analista de Datos que inicia el 15 de diciembre?");
+      var sug = document.createElement("div"); sug.className = "vb-sug";
+      ["¿Qué horarios tiene?", "¿Qué cursos incluye?", "¿Necesito saber algo antes?"].forEach(function (t) {
+        var x = document.createElement("button"); x.type = "button"; x.textContent = t; x.onclick = function () { sug.remove(); enviar(t); }; sug.appendChild(x);
+      });
+      caja.appendChild(sug);
+    }
+    function enviar(texto) {
+      texto = (texto || "").trim(); if (!texto || ocupado) return;
+      ocupado = true; burbuja("usuario", texto); historial.push({ rol: "usuario", texto: texto });
+      var espera = burbuja("viernes", "Escribiendo…");
+      fetch(API + "/publico/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mensajes: historial.slice(-6) }) })
+        .then(function (r) { return r.json(); })
+        .then(function (d) { var t = (d.respuesta || "").split("51912454308").join(C.whatsapp) || "Escríbenos por WhatsApp: https://wa.me/" + C.whatsapp; espera.innerHTML = enlaces(t); historial.push({ rol: "viernes", texto: t }); })
+        .catch(function () { espera.innerHTML = enlaces("Ahora no puedo responder 🙏. Un asesor te atiende por WhatsApp: https://wa.me/" + C.whatsapp); })
+        .finally(function () { ocupado = false; caja.scrollTop = caja.scrollHeight; });
+    }
+    boton.onclick = function () { panel.classList.add("abierto"); boton.style.display = "none"; if (!caja.children.length) inicio(); entrada.focus(); };
+    document.getElementById("vbCerrar").onclick = function () { panel.classList.remove("abierto"); boton.style.display = ""; };
+    form.addEventListener("submit", function (e) { e.preventDefault(); var t = entrada.value; entrada.value = ""; enviar(t); });
+  })();
+</script>
+</body>
+</html>
